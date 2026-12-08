@@ -17,7 +17,7 @@ export ANKI_BASE="$HOME/org-files/anki-data"
 # eval "$(pyenv virtualenv-init -)"
 
 export FZF_CTRL_R_OPTS="--height 10"
-export FZF_ALT_C_OPTS='--no-height --no-reverse'
+export FZF_ALT_C_OPTS='--height 10 --no-reverse'
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
 
 fzf_open() {
@@ -45,7 +45,7 @@ bindkey '^f' fzf_dir
 bindkey '\er' tms_open
 
 alias get_idf='. $HOME/esp/esp-idf/export.sh'
-alias code="code --enable-features=UseOzonePlatform,WaylandWindowDecorations --ozone-platform=wayland"
+# alias code="code --enable-features=UseOzonePlatform,WaylandWindowDecorations --ozone-platform=wayland"
 alias vi="nvim"
 # eval $(opam env)
 
